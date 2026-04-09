@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "skills": {
+    "obsidian": {
+      "name": "Obsidian",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=obsidian",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "openai-whisper": {
+      "name": "Openai Whisper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=openai-whisper",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "notion": {
+      "name": "Notion",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=notion",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "slack": {
+      "name": "Slack",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=slack",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "things-mac": {
+      "name": "Things Mac",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=things-mac",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "github": {
+      "name": "Github",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=github",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "discord": {
+      "name": "Discord",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=discord",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "apple-notes": {
+      "name": "Apple Notes",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=apple-notes",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "bear-notes": {
+      "name": "Bear Notes",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=bear-notes",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "apple-reminders": {
+      "name": "Apple Reminders",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=apple-reminders",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "1password": {
+      "name": "1password",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=1password",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "video-frames": {
+      "name": "Video Frames",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=video-frames",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "summarize": {
+      "name": "Summarize",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=summarize",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "blogwatcher": {
+      "name": "Blogwatcher",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=blogwatcher",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "trello": {
+      "name": "Trello",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=trello",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "openai-image-gen": {
+      "name": "Openai Image Gen",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=openai-image-gen",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "spotify-player": {
+      "name": "Spotify Player",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=spotify-player",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "sonoscli": {
+      "name": "Sonoscli",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=sonoscli",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "openhue": {
+      "name": "Openhue",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=openhue",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "gog": {
+      "name": "Gog",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=gog",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "camsnap": {
+      "name": "Camsnap",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=camsnap",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "oracle": {
+      "name": "Oracle",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=oracle",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "goplaces": {
+      "name": "Goplaces",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=goplaces",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "gemini": {
+      "name": "Gemini",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=gemini",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "imsg": {
+      "name": "Imsg",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=imsg",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "himalaya": {
+      "name": "Himalaya",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=himalaya",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "blucli": {
+      "name": "Blucli",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=blucli",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "bluebubbles": {
+      "name": "Bluebubbles",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=bluebubbles",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "peekaboo": {
+      "name": "Peekaboo",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=peekaboo",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "mcporter": {
+      "name": "Mcporter",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=mcporter",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "nano-banana-pro": {
+      "name": "Nano Banana Pro",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=nano-banana-pro",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "nano-pdf": {
+      "name": "Nano Pdf",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=nano-pdf",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "session-logs": {
+      "name": "Session-logs",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=session-logs",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "songsee": {
+      "name": "Songsee",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=songsee",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "tmux": {
+      "name": "Tmux",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=tmux",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "eightctl": {
+      "name": "Eightctl",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=eightctl",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "gifgrep": {
+      "name": "Gifgrep",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=gifgrep",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "xurl": {
+      "name": "Xurl",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=xurl",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "qiushi": {
+      "name": "求是",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=qiushi",
+      "source": "skillhub",
+      "version": "1.0.0"
+    }
+  }
+}

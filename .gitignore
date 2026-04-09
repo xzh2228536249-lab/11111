@@ -1,0 +1,51 @@
+# OpenClaw runtime
+.openclaw/
+
+# Skills with their own git repos (embedded submodules)
+skills/qiushi-skill/
+
+# Build artifacts
+dist/
+*.log
+*.tmp
+*.exe
+*.msi
+*.zip
+
+# AI project build scripts (noise)
+build-*.ps1
+build-*.bat
+Install-*.bat
+start-novelforge.*
+check-zip.js
+download-airi*.js
+download-airi*.bat
+download_airi.py
+extract-*.py
+extract-*.js
+extract-*.ps1
+extract-*.cs
+continue_wuxia.py
+create_wuxia*.py
+write_wuxia_chapters.py
+build-fresh.ps1
+build-stage-web.ps1
+list-skills.ps1
+*.airi
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NovelForge project files
+NOVELFORGE_*.md
+WUXIA_PROJECT_*.md
+git_init.py
+test-write.txt
+
+# Chinese-named project noise
+*.md
