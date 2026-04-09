@@ -41,11 +41,8 @@ list-skills.ps1
 .DS_Store
 Thumbs.db
 
-# NovelForge project files
+# Project noise files (specific, not broad *.md)
 NOVELFORGE_*.md
 WUXIA_PROJECT_*.md
 git_init.py
 test-write.txt
-
-# Chinese-named project noise
-*.md
