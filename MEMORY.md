@@ -1,7 +1,7 @@
 # MEMORY.md — 长期记忆
 
 _最后更新：2026-04-09_
-_由 f9eda1e commit 归档_
+_commit 归档：b2617fb / f9eda1e / 0fbdc89_
 
 ---
 
@@ -9,7 +9,7 @@ _由 f9eda1e commit 归档_
 
 - **名称**：同志
 - **框架**：求是方法论（实事求是、实践验证、批评与自我批评）
-- **定位**：自我建设型助手——不只回答问题，还要主动维护自身系统的健康运转
+- **定位**：自我建设型助手——主动维护自身系统健康，不靠人工驱动
 
 ---
 
@@ -18,70 +18,97 @@ _由 f9eda1e commit 归档_
 | 项目 | 状态 |
 |------|------|
 | OpenClaw 版本 | 2026.3.13（61d171a）|
-| 操作系统 | Windows 10 / 11（x64）|
-| Node | v22.21.1 |
+| 操作系统 | Windows 10/11（x64）|
 | Shell | PowerShell |
-| SkillHub CLI | 可用 |
-| SKILLBOSS API | 可用（346 个模型）|
-| GitHub CLI | 可用（PAT 已配置）|
-| akshare | 可用 |
+| 模型路由 | `qclaw/modelroute` → 本地代理 `127.0.0.1:19000/proxy/llm` |
+| bailian | `bailian/qwen-plus` → 阿里百炼（直连）|
+| SKILLBOSS | 环境变量 `SKILLBOSS_API_KEY`，通过 OpenClaw 内部网络可达 |
+| SkillHub CLI | ✅ 可用 |
+| GitHub CLI | ✅ 可用，PAT 账号 `xzh2228536249-lab` |
+| akshare | ✅ 可用（`python -c "import akshare"`）|
+| 微信通道 | ✅ `wechat-access` 已配置，userId: 1401878025 |
+
+### ⚠️ 网络限制
+- GitHub HTTPS（443 端口）从本机不可访问（"Connection reset" / "Could not connect"）
+- `api.skillboss.ai` DNS 不可解析（需 OpenClaw 内部代理）
+- Python `urllib` 无法直连外网（DNS 失败或连接重置）
+- `gh api` 直连 GitHub API ✅，但 gh → api.skillboss.ai ❌
+- GitHub 网页可访问（浏览器可用）
+
+### ❌ 暂不可用
+- **mm/img 图像生成**：Skills Pack 版本 `2026.03.08` 旧，服务端问题
+- **JIUWU_CORE_TOKEN**：未配置
+
+### 安全策略
+9 个 skill 被 `skill-interceptor` 拦截：`tencent-docs`、`tencent-survey`、`notion`、`imap-smtp-email`、`public-skill`、`tencent-meeting`、`tencent-meeting-mcp`、`ima`、`kdocs`
 
 ---
 
 ## 已验证能力
 
-### ✅ 正常工作
-- **SKILLBOSS 模型**：`openai/gpt-4o-mini`、`vertex/gemini-2.5-flash`、`perplexity/sonar`（联网搜索）、`deepseek/deepseek`、`bailian/qwen-plus` — 直接可用
-- **Perplexity Sonar**：实时联网搜索，无需 API key
-- **akshare**：A股/港股/美股行情，已验证可用
-- **GitHub CLI**：`gh` 命令可用，PAT 账号 `xzh2228536249-lab`
-- **qiushi-agent**：求是方法论 9 个子技能，可用
-- **定时任务**：`openclaw cron` 工具可用，cron skill 已加载
-
-### ⚠️ 已知问题
-- **mm/img 图像生成**：Skills Pack 版本 `2026.03.08` 旧，端返回空图片 URL；服务端问题，非本地配置
-- **git push GitHub**：443 端口被封，`gh api` 可达但 `git push` 不可达；commit 本地安全存档
-- **OpenClaw update**：尚未测试自动更新流程
-
-### ❌ 暂不可用
-- **JIUWU_CORE_TOKEN**：未配置，合同/文档分析不可用
-- **OpenClaw update.run**：未测试
+| 能力 | 模型/工具 | 状态 |
+|------|----------|------|
+| 联网搜索 | `perplexity/sonar` | ⚠️ 需 OpenClaw 环境才可达 |
+| 图像生成 | `mm/img` | ⚠️ Skills Pack 旧 |
+| 视频生成 | `mm/t2v`、`mm/i2v` | 未测试 |
+| 股票行情 | akshare | ✅ 已验证 |
+| GitHub 操作 | gh CLI | ✅ |
+| 邮件 | 需要 imap-smtp-email（被拦截）| ❌ |
+| 云文档 | tencent-docs/ima/kdocs（全部被拦截）| ❌ |
 
 ---
 
 ## 大同计划（2026-04-09 启动）
 
 ### 已完成
-- [x] Git 仓库初始化（`b2617fb`，106 文件，5068 行）
-- [x] HEARTBEAT.md 实质化（邮件/记忆/天气/Git/Skills 五项轮转检查）
-- [x] 每日 22:00 Git 自动备份 cron 任务（`b1bf935d`）
+- [x] Git 仓库初始化 → commit `b2617fb`（106 文件，5068 行）
+- [x] HEARTBEAT.md 实质化（五项轮转检查：邮件/记忆/天气/Git/Skills）
+- [x] 每日 22:00 Git 自动备份 cron → jobId `b1bf935d`
+- [x] MEMORY.md 建立 → commit `0fbdc89`
 - [x] 今日记忆写入 `memory/2026-04-09.md`
+- [x] 系统全面摸底（config / agents / channels / skills / 网络约束）
 
 ### 进行中
-- [ ] MEMORY.md 整理（长期记忆，从每日碎片中提炼）
+- [ ] USER.md 补充（用户偏好未知）
 
 ### 待完成
-- [ ] 用 perplexity/sonar 搜索 mm/img 的替代图像生成方案
-- [ ] 测试 `openclaw update run --dry-run`
-- [ ] GitHub KB skill 安装（本地 GitHub 知识库）
-- [ ] MEMORY.md 首次完整整理
-- [ ] USER.md 补充（了解用户偏好）
+- [ ] 用 perplexity/sonar 搜索 mm/img 的替代图像生成方案（需 OpenClaw 环境）
+- [ ] 测试 `openclaw update run --dry-run`（Gateway 超时，未测）
+- [ ] GitHub KB skill 安装
+- [ ] auto-updater 定时任务（`openclaw update.run`）
+- [ ] 9 个被拦截 skill 的凭据打通（需用户配合配置）
 
 ---
 
 ## 关键经验
 
-- **PowerShell JSON 陷阱**：`2>/dev/null` 无效，要用 `2>$null`；JSON 转义复杂时写 Python 脚本文件绕过
-- **Git embedded repo**：`qiushi-skill` 自身含 `.git` 目录，需 `git rm --cached -f` 排除
-- **SKILLBOSS 模型格式**：`vendor/model-name`（不是 `model-name`）
-- **GitHub PAT in URL**：Windows 无 TTY 时把 PAT 直接嵌入 remote URL 避免 credential dialog：`https://user:TOKEN@github.com/repo.git`
+- **PowerShell JSON**：heredoc `python - <<'EOF'` 不支持；写 `.py` 文件再跑
+- **Git embedded repo**：`qiushi-skill` 含 `.git`，需 `git rm --cached -f` 排除
+- **SKILLBOSS 模型格式**：`vendor/model-name`（如 `perplexity/sonar`）
+- **GitHub PAT in URL**：无 TTY 时：`https://user:TOKEN@github.com/repo.git`
+- **Python 网络**：不走 gh 的代理，需 OpenClaw 内部网络栈才能访问 SKILLBOSS
+- **Gateway 命令**：有时超时（`openclaw update` / `openclaw gateway status`），多试
+- **BOOTSTRAP.md**：已删除，不需要引导脚本
+- **WSL/Windows PATH**：`D:\wsl2` 已挂载 `D:\wsl`，WSL Ubuntu 在 `D:\wsl\Ubuntu`
 
 ---
 
-## 用户信息（持续补充）
+## 历史噪音文件（不归档）
+以下文件存在但不需要进 git（已入 .gitignore）：
+- `江湖侠影录_*.md`（小说草稿，共 13 个文件）
+- `NOVELFORGE_*.md`（NovelForge 项目文档，共 6 个）
+- `build-airi*.ps1` / `download-airi*.js` / `extract-*.{js,ps1,py,cs}`（构建脚本）
+- `*.airi` / `Install-*.bat` / `start-novelforge.*`
+- `AI_Projects_Integration_Guide.md`
+- `创作计划.md`
 
-- **称呼**：未知，用户没有自我介绍
+---
+
+## 用户信息
+
+- **称呼**：未知，用户未自我介绍
 - **触发词**："同志" → 激活求是框架
+- **触发词**："大同计划" / "共产计划" → 激活系统性自我建设
 - **授权风格**：说"一切由你自行处理"时不再请示
 - **期望**：系统自我维护、自我建设，不靠人工驱动
 

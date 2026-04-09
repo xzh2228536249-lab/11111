@@ -12,9 +12,9 @@ dist/
 *.msi
 *.zip
 
-# AI project build scripts (noise)
+# AI project build scripts
 build-*.ps1
-build-*.bat
+build-airi*.ps1
 Install-*.bat
 start-novelforge.*
 check-zip.js
@@ -32,17 +32,9 @@ build-fresh.ps1
 build-stage-web.ps1
 list-skills.ps1
 *.airi
+git_init.py
+test-write.txt
 
 # Environment
 .env
 .env.*
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Project noise files (specific, not broad *.md)
-NOVELFORGE_*.md
-WUXIA_PROJECT_*.md
-git_init.py
-test-write.txt
