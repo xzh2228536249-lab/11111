@@ -75,14 +75,16 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89 / e733c58 / a1cf30c_
 - [ ] USER.md 补充（用户偏好未知）
 - [ ] 飞书连接状态验证（重启后是否成功建立 websocket）
 - [ ] 求是 skill 安装（用户未提供仓库链接，待回复）
-- [ ] ComfyUI 秋叶整合包：需下载 Launcher exe 或改用系统 Python（根因：embedded Python 依赖 Launcher 初始化路径）
+- [ ] ComfyUI 秋叶整合包：Launcher v1.0.7 已下载放到目录，待用户双击测试（版本可能不匹配 + 路径含中文）
 
 ### 项目
 - **ComfyUI 秋叶整合包**（2026-04-10 诊断）
   - 路径：`E:\BaiduNetdiskDownload\02 Comfyui安装包+模型\`
   - 状态：Python 源码已解压，Torch CUDA 包已包含，模型 3 个就位
-  - 根因：秋叶整合包依赖 WPF Launcher 初始化 embedded Python，直接跑 `sys.path = []`
-  - 下一步：下载 Launcher exe 或用系统 Python 3.11 + pip install torch
+  - 根因：秋叶整合包依赖 WPF Launcher 初始化 embedded Python，DLLs/ 目录为空，_codecs.pyd 缺失
+  - Launcher v1.0.7 已下载放到目录（gh release download）
+  - 风险：版本可能不匹配（v1.0.7 Launcher vs v1.1 整合包），路径含中文
+  - 待办：用户双击 ComfyUI.v1.0.7.exe 测试；如失败则从 Bilibili 下载完整包到纯英文路径
 
 ### 待完成
 - [ ] 用 perplexity/sonar 搜索 mm/img 的替代图像生成方案（需 OpenClaw 环境）
@@ -104,7 +106,7 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89 / e733c58 / a1cf30c_
 - **BOOTSTRAP.md**：已删除，不需要引导脚本
 - **WSL/Windows PATH**：`D:\wsl2` 已挂载 `D:\wsl`，WSL Ubuntu 在 `D:\wsl\Ubuntu`
 - **PowerShell curl**：`curl` 是 `Invoke-WebRequest` 别名，需用 `curl.exe` 调真正 curl
-- **秋叶整合包 Python**：embedded Python 依赖 Launcher（WPF .NET）初始化 `sys.path`，直接跑找不到库
+- **秋叶整合包 Python**：embedded Python 依赖 Launcher（WPF .NET）初始化，DLLs/ 为空缺 _codecs.pyd；pyinterop.zip 只含 swlpatches 不含 .pyd
 
 ---
 
