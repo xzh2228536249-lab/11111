@@ -27,6 +27,7 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89_
 | GitHub CLI | ✅ 可用，PAT 账号 `xzh2228536249-lab` |
 | akshare | ✅ 可用（`python -c "import akshare"`）|
 | 微信通道 | ✅ `wechat-access` 已配置，userId: 1401878025 |
+| 飞书通道 | ✅ `feishu` 已配置（App ID: cli_a9266cc8aef8dbcc，websocket 模式，Gateway 已重启加载）|
 
 ### ⚠️ 网络限制
 - GitHub HTTPS（443 端口）从本机不可访问（"Connection reset" / "Could not connect"）
@@ -38,6 +39,7 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89_
 ### ❌ 暂不可用
 - **mm/img 图像生成**：Skills Pack 版本 `2026.03.08` 旧，服务端问题
 - **JIUWU_CORE_TOKEN**：未配置
+- **GitHub HTTPS**：本机直连不可达，需 OpenClaw 内部网络
 
 ### 安全策略
 9 个 skill 被 `skill-interceptor` 拦截：`tencent-docs`、`tencent-survey`、`notion`、`imap-smtp-email`、`public-skill`、`tencent-meeting`、`tencent-meeting-mcp`、`ima`、`kdocs`
@@ -67,9 +69,11 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89_
 - [x] MEMORY.md 建立 → commit `0fbdc89`
 - [x] 今日记忆写入 `memory/2026-04-09.md`
 - [x] 系统全面摸底（config / agents / channels / skills / 网络约束）
+- [x] 飞书渠道接入（`@openclaw/feishu`，App ID cli_a9266cc8aef8dbcc，websocket，Gateway 已重启加载）
 
 ### 进行中
 - [ ] USER.md 补充（用户偏好未知）
+- [ ] 飞书连接状态验证（重启后是否成功建立 websocket）
 
 ### 待完成
 - [ ] 用 perplexity/sonar 搜索 mm/img 的替代图像生成方案（需 OpenClaw 环境）

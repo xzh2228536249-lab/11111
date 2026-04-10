@@ -38,3 +38,9 @@ test-write.txt
 # Environment
 .env
 .env.*
+
+# 噪音文件（小说草稿等，不归档）
+江湖侠影录_*.md
+NOVELFORGE_*.md
+AI_Projects_Integration_Guide.md
+创作计划.md
