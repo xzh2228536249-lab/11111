@@ -1,7 +1,7 @@
 # MEMORY.md — 长期记忆
 
 _最后更新：2026-04-10_
-_commit 归档：b2617fb / f9eda1e / 0fbdc89 / e733c58_
+_commit 归档：b2617fb / f9eda1e / 0fbdc89 / e733c58 / a1cf30c_
 
 ---
 
