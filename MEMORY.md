@@ -1,7 +1,7 @@
 # MEMORY.md — 长期记忆
 
-_最后更新：2026-04-09_
-_commit 归档：b2617fb / f9eda1e / 0fbdc89_
+_最后更新：2026-04-10_
+_commit 归档：b2617fb / f9eda1e / 0fbdc89 / e733c58_
 
 ---
 
@@ -74,6 +74,7 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89_
 ### 进行中
 - [ ] USER.md 补充（用户偏好未知）
 - [ ] 飞书连接状态验证（重启后是否成功建立 websocket）
+- [ ] 求是 skill 安装（用户未提供仓库链接，待回复）
 
 ### 待完成
 - [ ] 用 perplexity/sonar 搜索 mm/img 的替代图像生成方案（需 OpenClaw 环境）
@@ -94,6 +95,7 @@ _commit 归档：b2617fb / f9eda1e / 0fbdc89_
 - **Gateway 命令**：有时超时（`openclaw update` / `openclaw gateway status`），多试
 - **BOOTSTRAP.md**：已删除，不需要引导脚本
 - **WSL/Windows PATH**：`D:\wsl2` 已挂载 `D:\wsl`，WSL Ubuntu 在 `D:\wsl\Ubuntu`
+- **PowerShell curl**：`curl` 是 `Invoke-WebRequest` 别名，需用 `curl.exe` 调真正 curl
 
 ---
 
